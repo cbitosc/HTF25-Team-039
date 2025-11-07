@@ -1,68 +1,82 @@
-﻿# HTF25-Team-039
+# 💻 CodeEditor: Interactive Multi-Language Playground
 
-## GitHub submission guide
+This project is a modern, feature-rich web-based code editor and execution playground. It allows developers to write code in multiple popular languages, instantly execute it using the Piston API, and view the results, errors, or output in a responsive side-by-side interface.
 
-In this Readme, you will find a guide on how to fork this Repository, add files to it, and make a pull request to contribute your changes.
+It is built as a highly interactive and aesthetically pleasing application, complete with dynamic UI elements and a foundation for next-generation features like voice commands.
 
-<details open>
-<summary><h3>1. Login to your GitHub Account</h3></summary>
-<br>
-<p>Go to <a href="https://github.com">github.com</a> to log in.</p>
-<ul>
-   <li>Open the <a href="https://github.com/cbitosc/HTF25-Team-039">current repo</a> in a new tab.</li>
-   <li>Perform all operations in the newly opened tab, and follow the current tab for instructions.</li>
-</ul>
-</details>
+-----
 
-<details open>
-<summary><h3>2. Fork the Repository</h3></summary>
-<br>
-<p align="center">
-  <img src="fork.jpeg" alt="Fork the Repository" height="300">
-</p>
-<ul>
- <li>In the newly opened tab, on the top-right corner, click on <b>Fork</b>.</li>
- <li>Enter the <b>Repository Name</b> as <b>HTF25-Team-039</b>.</li>
- <li>Then click <b>Create Fork</b>, leaving all other fields as default.</li>
- <li>After a few moments, you can view your forked repo.</li>
-</ul>
-</details>
+## ✨ Key Features
 
-<details open>
-<summary><h3>3. Clone your Repository</h3></summary>
-<br>
-<ul>
- <li>Click on <b>Code</b> and from the dropdown menu copy your <b>web URL</b> of your forked repository.</li>
- <li>Now open terminal on your local machine.</li>
- <li>Run this command to clone the repo:</li>
-<pre><code>git clone https://github.com/your-username/HTF25-Team-039.git</code></pre>
-</ul>
-</details>
+  * **Multi-Language Support**: Supports and executes code in over 10 languages, including JavaScript, Python, C++, and Rust.
+  * **Advanced Monaco Editor**: Provides a professional coding experience with syntax highlighting, automatic layout, and customizable themes and font sizes.
+  * **Real-Time Execution**: Integrates with the **Piston API** for remote code execution and returns outputs or detailed error messages.
+  * **Custom Theming**: Features multiple themes for the Monaco editor, including **VS Dark**, **GitHub Dark**, **Monokai**, and **Solarized Dark**.
+  * **Simulated Voice Command Button**: Includes a styled **Voice Command** button that animates through **"Connecting..."** and **"Listening..."** states upon click, establishing the UI foundation for a future voice assistant integration.
 
-<details open>
-<summary><h3>4. Adding files to the Repository</h3></summary>
-<br>
-<ul>
- <li>While doing it for the first time, create a new branch for your changes:</li>
-<pre><code>git checkout -b branch-name</code></pre>
- <li>Add your files or make modifications to existing files.</li>
- <li>Stage your changes:</li>
-<pre><code>git add .</code></pre>
- <li>Commit your changes:</li>
-<pre><code>git commit -m "Descriptive commit message"</code></pre>
- <li>Push your branch to your fork:</li>
-<pre><code>git push origin branch-name</code></pre>
-</ul>
-</details>
+-----
 
-<details open>
-<summary><h3>5. Create a Pull Request</h3></summary>
-<br>
-<ul>
- <li>Click on the <b>Contribute</b> button in your fork and choose <b>Open Pull Request</b>.</li>
- <li>Leave all fields as default, then click <b>Create Pull Request</b>.</li>
- <li>Wait a few moments; your PR is now submitted.</li>
-</ul>
-</details>
+## ⚙️ Tech Stack
 
-## Thanks for participating!
+  * **Framework**: Next.js (v15.5.6).
+  * **UI/Styling**: React (v19.2.0) with Tailwind CSS and Framer Motion for modern animations.
+  * **State Management**: Zustand.
+  * **Editor**: Monaco Editor (`@monaco-editor/react`).
+  * **Executor**: Piston API (`https://emkc.org/api/v2/piston/execute`).
+
+-----
+
+## 🌐 Supported Languages
+
+The playground supports a variety of compiled and interpreted languages:
+
+  * **JavaScript** (Runtime v18.15.0)
+  * **TypeScript** (Runtime v5.0.3)
+  * **Python** (Runtime v3.10.0)
+  * **Java** (Runtime v15.0.2)
+  * **Go** (Runtime v1.16.2)
+  * **Rust** (Runtime v1.68.2)
+  * **C++** (Runtime v10.2.0)
+  * **C\#** (Runtime v6.12.0)
+  * **Ruby** (Runtime v3.0.1)
+  * **Swift** (Runtime v5.3.3)
+
+-----
+
+## 🚀 Getting Started
+
+To set up and run this project locally, follow the standard Next.js procedures.
+
+### 1\. Prerequisites
+
+Make sure you have [Node.js](https://nodejs.org/en) (v18.18.0 or later recommended) and npm/yarn/pnpm installed.
+
+### 2\. Installation
+
+Navigate to the project directory and install the dependencies:
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+### 3\. Run Locally
+
+Start the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+```
+
+The application should now be running and accessible at:
+
+> [http://localhost:3000](https://www.google.com/search?q=http://localhost:3000)
+
+You can now start editing the code in the editor and clicking **Run Code** to see your outputs.
